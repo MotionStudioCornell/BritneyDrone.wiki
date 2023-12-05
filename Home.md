@@ -5,11 +5,11 @@ Welcome to the BritneyDrone wiki!
 
 ### Contents
 
-* [Hardware](https://github.com/MotionStudioCornell/DylanDrone/wiki/Hardware)
+* [Hardware](https://github.com/MotionStudioCornell/BritneyDrone/wiki/Hardware)
 
-* [Software](https://github.com/MotionStudioCornell/DylanDrone/wiki/Software)
+* [Software](https://github.com/MotionStudioCornell/BritneyDrone/wiki/Software)
 
-* [Development](https://github.com/MotionStudioCornell/DylanDrone/wiki/Development)
+* [Development](https://github.com/MotionStudioCornell/BritneyDrone/wiki/Development)
 
 ### Authors
 
