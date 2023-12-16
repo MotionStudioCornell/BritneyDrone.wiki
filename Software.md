@@ -1,7 +1,46 @@
 ## Flight Control
 
+The term "Software" will refer to the flight software on the Raspberry Pi Pico being programmed in pure C and the Pico C SDK.
+
 ### Components Used
 
+
+The parts being directed are connected to the Pico are:
+
+- The [Electronic Speed Control (ESC)](https://shop.tmotor.com/products/fpv-drones-mini-f45a-6s-4in1)
+
+
+- The [Inertia Measurement Unit (IMU)](https://invensense.tdk.com/download-pdf/mpu-9250-datasheet/)
+
+- The [Radio Module](https://www.getfpv.com/happymodel-expresslrs-nano-2-4ghz-ep2-rx.html)
+
+
 ### How it Works
+
+## Electronic Speed Control (ESC) Library (`esc.h`, `esc.c`)
+
+As for our ESC, which is loaded with the BLHeli32 firmware([Datasheet](https://raw.githubusercontent.com/bitdump/BLHeli/master/BLHeli_32%20ARM/BLHeli_32%20manual%20ARM%20Rev32.x.pdf)), its control signal to the motors is represented by a three-phase voltage signal.
+
+To command the ESC from Pico, we need to send PWM signals with different duty cycles to represent 0%-100% throttle. Turns out, it expects a 
+`50Hz` PWM signal, with a `5% duty-cycle` representing `min throttle(0%)` and a `10% duty-cycle` representing `max throttle(100%)`. 
+
+The ESC library consists of a struct `ESC` to store information and several functions:
+
+- `esc_setup()` takes in an `ESC` struct, PWM pin information, and other PWM characteristics to initialize the corresponding Pin with the desired frequency/wrap/slice/level and enables the PWM.
+
+- `cali_motor()` calibrates the ESC to determine the min and max throttle. It should be done on an occasional basis; every time the ESC is calibrated, the calibration information is stored on the ESC memory.
+
+- `arm_motor()` initiates the arming sequence PWM to the ESC to start taking in motor control commands. In our case, it sends the 0% throttle(10% duty-cycle) PWM signal until two beeps are heard.
+
+- `motor_control()` takes in an `ESC` struct, `percent_throttle` in `[0,1]`, and the `MOTOR_NUM`, converts the throttle signal to the corresponding PWM signal and sends it to the desired motor.
+
+
+
+
+
+
+
+
+
 
 ### Code structure
