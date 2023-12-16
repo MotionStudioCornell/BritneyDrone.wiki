@@ -1,8 +1,8 @@
-## Flight Control
+# Flight Control
 
 The term "Software" will refer to the flight software on the Raspberry Pi Pico being programmed in pure C and the Pico C SDK.
 
-### Components Used
+## Components Used
 
 
 The parts being directed are connected to the Pico are:
@@ -15,9 +15,13 @@ The parts being directed are connected to the Pico are:
 - The [Radio Module](https://www.getfpv.com/happymodel-expresslrs-nano-2-4ghz-ep2-rx.html)
 
 
-### How it Works
+## How it Works
 
-## Electronic Speed Control (ESC) Library (`esc.h`, `esc.c`)
+
+
+## Code structure
+
+### Electronic Speed Control (ESC) Library (`esc.h`, `esc.c`)
 
 As for our ESC, which is loaded with the BLHeli32 firmware([Datasheet](https://raw.githubusercontent.com/bitdump/BLHeli/master/BLHeli_32%20ARM/BLHeli_32%20manual%20ARM%20Rev32.x.pdf)), its control signal to the motors is represented by a three-phase voltage signal.
 
@@ -38,9 +42,3 @@ The ESC library consists of a struct `ESC` to store information and several func
 
 
 
-
-
-
-
-
-### Code structure
