@@ -19,7 +19,26 @@ The parts being directed are connected to the Pico are:
 
 
 
-## Code structure
+## Code Structure
+
+```
+- controller/
+  - build/
+  - src/
+    - P2.c
+    - CMakelists.txt
+  - lib/
+    - ESC/
+      - ESC.h
+      - ESC.c
+    - MPU9250/
+      - mpu9250.h
+      - mpu9250.c
+```
+
+`P2.c` is the main entry point of the flight software. Under `lib/`, we have two main libraries we have developed for the ESC and the IMU.
+
+
 
 ### Electronic Speed Control (ESC) Library (`esc.h`, `esc.c`)
 
