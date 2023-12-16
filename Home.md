@@ -13,3 +13,4 @@ Welcome to the BritneyDrone wiki!
 
 ### Authors
 
+Deemo Chen & Megan Wong
