@@ -1,6 +1,6 @@
 # Flight Control
 
-The term "Software" will refer to the flight software on the Raspberry Pi Pico being programmed in pure C and the Pico C SDK.
+The Flight Software on the Raspberry Pi Pico is written in pure C with the Pico C/C++ SDK.
 
 ## Components Used
 
@@ -8,7 +8,6 @@ The term "Software" will refer to the flight software on the Raspberry Pi Pico b
 The parts being directed connected to the Pico are:
 
 - The [Electronic Speed Control (ESC)](https://shop.tmotor.com/products/fpv-drones-mini-f45a-6s-4in1)
-
 
 - The [Inertia Measurement Unit (IMU)](https://invensense.tdk.com/download-pdf/mpu-9250-datasheet/)
 
@@ -77,7 +76,7 @@ The ESC library consists of a struct `ESC` to store information and several func
 
 **Related files:** `mpu9250.h`, `mpu9250.c`
 
-We chose the MPU9250 IMU for its SPI connection, which enables a higher data transmission frequency than a regular I2C protocol.
+We chose the MPU9250 IMU for its SPI connection, which enables a higher data transmission frequency than a regular I2C protocol. This library is universal for any generic MPU9250s.
 
 **Data Sheet**: https://invensense.tdk.com/wp-content/uploads/2015/02/PS-MPU-9250A-01-v1.1.pdf
 
@@ -85,6 +84,28 @@ We chose the MPU9250 IMU for its SPI connection, which enables a higher data tra
 
 (This library is quite low-level, as it involves register-level interaction.)
 
+
+The MPU9250 library consists of a struct `mpu9250` to store sensor data(raw, bias, calibrated) and SPI pin.
+
+**Low-Level Functions:**
+
+- `cs_select()` clears the assembly with `nops` and actives the chip select pin
+
+- `cs_select()` clears the assembly with `nops` and deactivates the chip select pin
+
+- `read_registers()` is a helper function that uses SPI to read imu register values
+
+- `convert()` is a helper function that converts the raw sensor data from the register to correct data using the corresponding sensor sensitivity.
+
+**High-Level Functions:**
+
+- `mpu9250_setup()` takes a set of SPI pins and properly sets up. Then, it starts the SPI connection by sending reg `0x6B` data `0x01`.
+
+- `gyro_cal()` takes in a `buffer_size` variable, collects that many gyroscope data and calculates a bias by taking the average, then finally stores it in the `mpu9250` struct
+
+- `acc_cal()` takes in a `buffer_size` variable, collects that many accelerometer data and calculates a bias by taking the average, then finally stores it in the `mpu9250` struct
+
+- `mpu9250_update()` reads raw data from the register, converts it to correct data depending on the sensor sensitivity, and applies the offsets, finally stores it in the `mpu9250` struct.
 
 
 
