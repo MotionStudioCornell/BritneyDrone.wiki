@@ -38,9 +38,24 @@ The parts being directed are connected to the Pico are:
 
 `P2.c` is the main entry point of the flight software. Under `lib/`, we have two main libraries we have developed for the ESC and the IMU.
 
+### Build
+
+Requirement:
+
+Raspberry Pi Pico C/C++ SDK installed.
+
+In `controller/src/`
+
+`cd build`
+
+`cmake ../src -DPICO_BOARD=pico_w`
+
+`make`
 
 
-### Electronic Speed Control (ESC) Library (`esc.h`, `esc.c`)
+### Electronic Speed Control (ESC) Library 
+
+**Related files:** `esc.h`, `esc.c`
 
 As for our ESC, which is loaded with the BLHeli32 firmware([Datasheet](https://raw.githubusercontent.com/bitdump/BLHeli/master/BLHeli_32%20ARM/BLHeli_32%20manual%20ARM%20Rev32.x.pdf)), its control signal to the motors is represented by a three-phase voltage signal.
 
@@ -55,7 +70,21 @@ The ESC library consists of a struct `ESC` to store information and several func
 
 - `arm_motor()` initiates the arming sequence PWM to the ESC to start taking in motor control commands. In our case, it sends the 0% throttle(10% duty-cycle) PWM signal until two beeps are heard.
 
-- `motor_control()` takes in an `ESC` struct, `percent_throttle` in `[0,1]`, and the `MOTOR_NUM`, converts the throttle signal to the corresponding PWM signal and sends it to the desired motor.
+- `motor_control()` takes in an `ESC` struct, a `percent_throttle` variable in `[0,1]`, and a `MOTOR_NUM` variable. It converts the throttle signal to the corresponding PWM signal and sends it to the desired motor.
+
+
+### Inertia Measurement Unit (IMU) Library 
+
+**Related files:** `mpu9250.h`, `mpu9250.c`
+
+We chose the MPU9250 IMU for its SPI connection, which enables a higher data transmission frequency than a regular I2C protocol.
+
+**Data Sheet**: https://invensense.tdk.com/wp-content/uploads/2015/02/PS-MPU-9250A-01-v1.1.pdf
+
+**Register Map**: https://invensense.tdk.com/wp-content/uploads/2015/02/MPU-9250-Register-Map.pdf
+
+(This library is quite low-level, as it involves register-level interaction.)
+
 
 
 
