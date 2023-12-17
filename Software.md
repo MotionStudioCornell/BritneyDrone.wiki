@@ -52,6 +52,9 @@ cmake ../src -DPICO_BOARD=pico_w
 
 make
 ```
+### Flash
+
+Find `P2.uf2` in the `build/` dir, and drag it onto the Pico MSD(Or any methods you prefer)
 
 
 ### Electronic Speed Control (ESC) Library 
