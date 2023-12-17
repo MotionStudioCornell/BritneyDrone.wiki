@@ -5,7 +5,7 @@ The term "Software" will refer to the flight software on the Raspberry Pi Pico b
 ## Components Used
 
 
-The parts being directed are connected to the Pico are:
+The parts being directed connected to the Pico are:
 
 - The [Electronic Speed Control (ESC)](https://shop.tmotor.com/products/fpv-drones-mini-f45a-6s-4in1)
 
