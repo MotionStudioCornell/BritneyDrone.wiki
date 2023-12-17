@@ -25,7 +25,7 @@ The parts being directed connected to the Pico are:
 
 ## How it Works
 
-The current state of the flight software is a one-core, single-threading system with interprets. It takes input from the handheld controller, sends data to the radio receiver, decodes the throttle information, converts to motor control PWM, collects IMU data, and sends the control signal to the ESC, which generates a three-phase voltage to control the speed of the motors.
+The current state of the flight software is a one-core, single-threading system with interrupts. It takes input from the handheld controller, sends data to the radio receiver, decodes the throttle information, converts to motor control PWM, collects IMU data, and sends the control signal to the ESC, which generates a three-phase voltage to control the speed of the motors.
 
 The pseudocode for the flight software entry point `P2.c` can be expressed as:
 
