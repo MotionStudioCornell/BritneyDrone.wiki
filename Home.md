@@ -2,6 +2,7 @@ Welcome to the BritneyDrone wiki!
 
 ### Overview
 
+Britney, our second quadcopter prototype, utilizes a Raspberry Pi Pico-based platform, with the intention of providing students with a hands-on, low-level study experience of a more intricate system.
 
 ### Contents
 
