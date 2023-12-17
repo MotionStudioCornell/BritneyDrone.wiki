@@ -39,17 +39,19 @@ The parts being directed connected to the Pico are:
 
 ### Build
 
-Requirement:
+**Requirement**:
 
 Raspberry Pi Pico C/C++ SDK installed.
 
 In `controller/src/`
 
-`cd build`
+```
+cd build
 
-`cmake ../src -DPICO_BOARD=pico_w`
+cmake ../src -DPICO_BOARD=pico_w
 
-`make`
+make
+```
 
 
 ### Electronic Speed Control (ESC) Library 
@@ -107,6 +109,15 @@ The MPU9250 library consists of a struct `mpu9250` to store sensor data(raw, bia
 
 - `mpu9250_update()` reads raw data from the register, converts it to correct data depending on the sensor sensitivity, and applies the offsets, finally stores it in the `mpu9250` struct.
 
+### Radio Module "Library" 
+
+**Related files:** `P2.c`
+
+The related code for the Radio receiver is not yet to be organized as a full-blown library, but its functionality is almost complete.
+
+- `radio_setup()` set up the UART connection with the radio receiver using uart1
+
+- `radio_irq_handler()` is the interrupt handler for the radio UART. It reads the UART character-by-character, stores them in a moving buffer, and converts the corresponding character to a global variable `throttle` that is being used to control the motor by calling `motor_control()`
 
 
 
