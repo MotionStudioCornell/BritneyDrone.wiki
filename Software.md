@@ -37,7 +37,7 @@ The parts being directed connected to the Pico are:
 
 `P2.c` is the main entry point of the flight software. Under `lib/`, we have two main libraries we have developed for the ESC and the IMU.
 
-### Build
+## Build
 
 **Requirement**:
 
@@ -52,10 +52,11 @@ cmake ../src -DPICO_BOARD=pico_w
 
 make
 ```
-### Flash
+## Flash
 
 Find `P2.uf2` in the `build/` dir, and drag it onto the Pico MSD(Or any methods you prefer)
 
+## Libraries 
 
 ### Electronic Speed Control (ESC) Library 
 
