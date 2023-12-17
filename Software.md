@@ -16,6 +16,12 @@ The parts being directed connected to the Pico are:
 
 - The [Radio Module](https://www.getfpv.com/happymodel-expresslrs-nano-2-4ghz-ep2-rx.html)
 
+<div style="display: flex;">
+  <img src="https://github.com/MotionStudioCornell/BritneyDrone/assets/39002684/909e5060-5b46-4ba5-be34-d8222373bb86" height="500" style="margin-right: 10px;">
+  <img src="https://github.com/MotionStudioCornell/P2-Schematics/blob/main/P2.svg?raw=true" height="500">
+</div>
+
+(The schematics is not yet updated, thus does not reflect the current build)
 
 ## How it Works
 
