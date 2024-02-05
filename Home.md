@@ -6,11 +6,11 @@ Britney, our second quadcopter prototype, utilizes a Raspberry Pi Pico-based pla
 
 ### Contents
 
-* [Hardware](https://github.com/MotionStudioCornell/BritneyDrone/wiki/Hardware)
+* [Hardware](https://github.com/MotionStudioCornell/BritneyDrone/wiki/Hardware): design, parts list, and build instructions
 
-* [Software](https://github.com/MotionStudioCornell/BritneyDrone/wiki/Software)
+* [Software](https://github.com/MotionStudioCornell/BritneyDrone/wiki/Software): 
 
-* [Development](https://github.com/MotionStudioCornell/BritneyDrone/wiki/Development)
+* [Development](https://github.com/MotionStudioCornell/BritneyDrone/wiki/Development): significant project updates
 
 ### Authors
 
