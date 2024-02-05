@@ -31,7 +31,9 @@ Developed plots of RPM, power, and efficiency against the changing parameters.
 
 ### 11/14
 
-Propellers were too big for the guards
+Propellers were too big for the gua
+<img width="278" alt="Screen Shot 2024-02-05 at 5 48 58 PM" src="https://github.com/MotionStudioCornell/BritneyDrone/assets/149438184/c11a6b89-50ab-43ae-bd51-aeb9c81d84a5">
+rds
 
 **Solution:** used Dylan's propellers... 
 
