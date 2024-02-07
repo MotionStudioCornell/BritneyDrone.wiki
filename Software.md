@@ -2,7 +2,7 @@
 
 The Flight Software on the Raspberry Pi Pico is written in pure C with the Pico C/C++ SDK.
 
-**Code Repo**: https://github.com/MotionStudioCornell/P2-Software
+**Code Repo**: https://github.com/MotionStudioCornell/BritneyDrone/tree/master/software
 
 
 ## Components Used
