@@ -1,4 +1,4 @@
-## # Welcome to the BritneyDrone wiki!
+## Welcome to the BritneyDrone wiki!
 
 ![IMG_0519](https://github.com/MotionStudioCornell/BritneyDrone/assets/39002684/23783275-0abc-4b0d-9ea0-496377a9fb3d)
 
