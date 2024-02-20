@@ -2,7 +2,19 @@
 
 ### Parts Used
 
+* **4x Motors** - EMAX ECO II Series 2306 - 1700kv
+* **1x Battery** - OVONIC 6S Lipo Battery 100C 1550mAh 22.2V Lipo Battery with XT60 Connector
+* **1x Controller** - RadioMaster Boxer EdgeTX RC Transmitter - ELRS 2.4GHz BLACK
+* **4x Propellers** - Gemfan Hurricane DP 51477 3-Blade
+* **1x Frame** - Lumenier QAV-R 2 Deadcat Freestyle Quadcopter Frame
+* **1x Electronic Speed Controller (ESC)** - MINI F45A 6S 4IN1
+* **1x MPU6050
+* **1x Raspberry Pi Pico**
+* **4x Propeller Guards** - Stan FPV 5" Injected UDP Propeller Guards
+
 ## How to build 
+
+
 
 ### Resulting Drone
 
