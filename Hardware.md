@@ -16,8 +16,9 @@
 
 1. Assemble frame
 - Follow this video for more in-depth assembly instructions: [Lumenier QAV R 2 Deadcat Assembly](https://www.youtube.com/watch?v=P3TvvqX3dTg&ab_channel=HuginnFPV)
+- Leave top plate unattached until last step
 
-<img src="https://github.com/MotionStudioCornell/BritneyDrone/assets/149438184/a5b9ff3a-7482-4b24-95c6-e8a9517d9e80" width=450>
+<img src="https://github.com/MotionStudioCornell/BritneyDrone/assets/149438184/a5b9ff3a-7482-4b24-95c6-e8a9517d9e80" width=400>
 
 2. Mount motors to frame
 
