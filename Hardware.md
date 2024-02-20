@@ -18,7 +18,7 @@
 2. Mount motors to frame
 3. Solder motors to ESC and battery connection
 4. Attach raspberry pie to frame
-5. Proceed to Software to configure motors
+5. Configure motors using Raspberry Pi
 6. Attach propellers
 7. Attach ducts
 8. Attach and secure battery
