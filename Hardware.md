@@ -17,7 +17,7 @@
 1. Assemble frame
 - Follow this video for more in-depth assembly instructions: [Lumenier QAV R 2 Deadcat Assembly](https://www.youtube.com/watch?v=P3TvvqX3dTg&ab_channel=HuginnFPV)
 
-<![IMG_4574 Large](https://github.com/MotionStudioCornell/BritneyDrone/assets/149438184/a5b9ff3a-7482-4b24-95c6-e8a9517d9e80) width=400>
+<img src="https://github.com/MotionStudioCornell/BritneyDrone/assets/149438184/a5b9ff3a-7482-4b24-95c6-e8a9517d9e80" width=450>
 
 2. Mount motors to frame
 
@@ -36,4 +36,4 @@
 
 ### Resulting Drone
 
-<img width="463" alt="Screen Shot 2023-12-16 at 5 05 37 PM" src="https://github.com/MotionStudioCornell/BritneyDrone/assets/149438184/d0383afa-13fe-48b0-8a54-8d57ae058d42">
+<img width="450" alt="Screen Shot 2023-12-16 at 5 05 37 PM" src="https://github.com/MotionStudioCornell/BritneyDrone/assets/149438184/d0383afa-13fe-48b0-8a54-8d57ae058d42">
