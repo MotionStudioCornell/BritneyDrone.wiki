@@ -2,7 +2,7 @@
 
 ### Parts Used
 
-* **4x Motors** - EMAX ECO II Series 2306 - 1700kv
+* **4x Motors** - EMAX ECO II Series 2306 (1700kv)
 * **1x Battery** - OVONIC 6S Lipo Battery 100C 1550mAh 22.2V Lipo Battery with XT60 Connector
 * **1x Controller** - RadioMaster Boxer EdgeTX RC Transmitter - ELRS 2.4GHz BLACK
 * **4x Propellers** - Gemfan Hurricane DP 51477 3-Blade
