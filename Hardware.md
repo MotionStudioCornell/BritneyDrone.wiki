@@ -9,7 +9,7 @@
 - **4x Propellers** - Gemfan Hurricane DP 51477 3-Blade
 - **1x Electronic Speed Controller (ESC)** - MINI F45A 6S 4IN1
 - **1x MPU9250**
-- **1x Raspberry Pi Pico**
+- **1x Raspberry Pi Pico W**
 - **4x Propeller Guards** - Stan FPV 5" Injected UDP Propeller Guards
 
 ## How to build 
@@ -24,15 +24,17 @@
 
 3. Solder motors to ESC and battery connection
 
-4. Attach Raspberry Pi to frame
+4. Attach Raspberry Pi Pico W/IMU/BEC unit to the frame. Make sure the imu is leveled with the frame
 
-5. Configure motors using Raspberry Pi
+5. Attach propellers
 
-6. Attach propellers
+6. Attach ducts
 
-7. Attach ducts
+7. Attach and secure battery
 
-8. Attach and secure battery
+8. Wait till the onboard LED flash green
+
+9. Pull the controller to the lowest throttle position
 
 
 ### Resulting Drone
