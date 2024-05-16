@@ -27,6 +27,55 @@ The parts being directed connected to the Pico are:
 
 The current state of the flight software is a one-core, single-threading system with interrupts. It takes input from the handheld controller, sends data to the radio receiver, decodes the throttle information, converts to motor control PWM, collects IMU data, and sends the control signal to the ESC, which generates a three-phase voltage to control the speed of the motors.
 
+## System Overview
+
+The flight control system can be divided into two subsystems: State Estimation and State Control.
+![Blank diagram (5)](https://github.com/MotionStudioCornell/BritneyDrone/assets/39002684/70ea756b-73db-4579-ad1b-0baf2b4024c5)
+
+**State Estimation**
+
+The controller system has its own de-noise filter implemented, namely the "leaky filter."
+
+Which is a simple low-pass filter with one hyper-parameter $\alpha$. Its output can be expressed as:
+
+$$\text{output(t+1)}=\alpha * \text{input(t)} + (1-\alpha) * \text{ouput(t)}$$
+
+And we use it to do a simple low-pass for gyroscope and accelerometer data.
+
+With the gyroscope and accelerometer values denoised. We use complementary filters to estimate the drone's roll, pitch, and yaw.
+
+The specifies of complementary filters can be found on Hunter's website. However, due to its limitations, we can only estimate the roll and pitch. Thus, yaw is just estimated by integrating the gyro z value.
+
+
+**State Control**
+
+We implement a simple PID controller, which can be orthogonalized into PID roll, PID pitch, and PID yaw control.
+
+Each of them is a 2D PID controller. 
+
+For roll, we are controlling the rpm of the left and right side propellers. 
+
+For pitch, we are controlling the rpm of the front and back side propellers. 
+
+For yaw, we are controlling the rpm of the diagonal propellers.
+
+What is worth noting is we can use the gyro readings directly as the values needed for the derivative term computation.
+
+An example to calculate the roll contribution to the final thrust:
+
+```
+  float roll_P = my_controller->Kp * (error.roll);
+  float roll_I = my_controller->Ki * (my_controller->integral_error.roll);
+  float roll_D = my_controller->Kd * (d_error.roll);
+
+  motor1 += -roll_P - roll_I - roll_D;
+  motor2 += -roll_P - roll_I - roll_D;
+
+  motor3 += roll_P + roll_I + roll_D;
+  motor4 += roll_P + roll_I + roll_D;
+```
+
+
 The pseudocode for the flight software entry point `P2.c` can be expressed as:
 
 ```
